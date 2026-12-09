@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeoWave</title>
+<meta name="description" content="Ta musique sur l'écran de verrouillage de ton Mac.">
+<meta property="og:title" content="NeoWave">
+<meta property="og:description" content="Ta musique sur l'écran de verrouillage de ton Mac.">
+<style>
+:root{--bleu:#0d2bb5;--nuit:#07175f;--creme:#e8dcc4;--ciel:#8fa8ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(var(--bleu),var(--nuit) 60%);background-color:var(--nuit);color:#fff;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:880px;margin:0 auto;padding:56px 18px 40px;text-align:center}
+h1,h2{font-family:"New York","Iowan Old Style",Georgia,serif;line-height:1.1}
+h1{font-size:clamp(54px,13vw,108px);color:var(--creme);letter-spacing:-.02em}
+.slogan{font-size:clamp(18px,4vw,23px);margin:10px 0 26px}
+.bouton{display:inline-block;background:var(--creme);color:var(--nuit);font-weight:700;text-decoration:none;padding:14px 30px;border-radius:99px}
+.bouton:focus-visible{outline:3px solid var(--ciel);outline-offset:3px}
+.petit{font-size:14px;opacity:.75;margin-top:12px}
+.ecran{margin:42px 0 64px;background:#08090c;padding:9px;border-radius:18px;box-shadow:0 30px 70px #0008}
+.ecran img{display:block;width:100%;height:auto;border-radius:10px}
+h2{font-size:34px;color:var(--creme);margin:0 0 20px}
+section{margin-bottom:56px;text-align:left}
+section h2{text-align:center}
+ol{list-style:none;padding:0;counter-reset:e}
+ol li{counter-increment:e;position:relative;padding:16px 18px 16px 62px;margin-bottom:10px;background:#ffffff14;border:1px solid #ffffff26;border-radius:16px}
+ol li::before{content:counter(e);position:absolute;left:18px;top:12px;font:700 26px Georgia,serif;color:var(--ciel)}
+ul{padding-left:20px}
+footer{font-size:13px;opacity:.65}
+</style>
+</head>
+<body>
+<main>
+  <h1>NeoWave</h1>
+  <p class="slogan">Ta musique sur l'écran de verrouillage de ton Mac.</p>
+  <a class="bouton" href="NeoWave.dmg" download>Télécharger pour Mac</a>
+  <p class="petit">Gratuit · Version bêta · Puce Apple · macOS 26 ou plus récent</p>
+
+  <div class="ecran"><img src="apercu.jpg" alt="Écran de verrouillage d'un Mac avec l'horloge, la pochette de l'album et le lecteur NeoWave"></div>
+
+  <section>
+    <h2>Installation</h2>
+    <ol>
+      <li>Depuis ton Mac, clique sur <b>Télécharger pour Mac</b>, puis ouvre <b>NeoWave.dmg</b>.</li>
+      <li>Fais glisser <b>NeoWave</b> dans le dossier <b>Applications</b>.</li>
+      <li>Ouvre NeoWave. macOS la bloque car elle n'est pas vérifiée par Apple : clique sur <b>Terminé</b>, sans la mettre à la corbeille.</li>
+      <li>Va dans <b>Réglages Système &gt; Confidentialité et sécurité</b>, descends, puis clique sur <b>Ouvrir quand même</b>. Fais-le seulement si tu fais confiance à la personne qui t'a donné ce lien.</li>
+      <li>Autorise NeoWave à contrôler <b>Spotify</b> ou <b>Musique</b>.</li>
+      <li>Lance un morceau, puis verrouille ton Mac avec <b>Control + Command + Q</b>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Bon à savoir</h2>
+    <ul>
+      <li>Les réglages s'ouvrent avec l'icône en forme d'onde, en haut de l'écran.</li>
+      <li>Le mot de passe et Touch ID restent ceux d'Apple.</li>
+      <li>Les pochettes Spotify sont chargées depuis Internet.</li>
+      <li>NeoWave utilise des fonctions internes de macOS : une mise à jour peut la casser.</li>
+      <li>Pour la désinstaller : décoche le lancement automatique, quitte NeoWave, puis mets l'app à la corbeille.</li>
+    </ul>
+  </section>
+
+  <footer>Projet personnel, sans lien avec Apple ni Spotify.</footer>
+</main>
+</body>
+</html>
